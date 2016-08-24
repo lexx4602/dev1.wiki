@@ -117,8 +117,7 @@ CREATE TABLE IF NOT EXISTS `passport` (
 -- Дамп данных таблицы `passport`
 --
 
-INSERT INTO `passport` (`id`, `users_id`, `name`, `sername`) VALUES
-(1, 1, 'Алексей', 'Борисов');
+
 
 -- --------------------------------------------------------
 
@@ -215,8 +214,7 @@ CREATE TABLE IF NOT EXISTS `users` (
 -- Дамп данных таблицы `users`
 --
 
-INSERT INTO `users` (`id`, `login`, `password`, `email`) VALUES
-(1, 'admin', '1234567890', 's_os@inbox.ru');
+
 
 -- --------------------------------------------------------
 
